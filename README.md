@@ -11,7 +11,7 @@ Imaget heter `sp-sparkiv-subsumsjon` som repoet, men Nais-applikasjonen heter av
 
 ## Integrasjoner
 
-- **Mottar** subsumsjoner på `flex.omrade-helse-etterlevelse`. Fra team SAS sendes de dit av [spre-subsumsjon](https://github.com/navikt/helse-spre/tree/main/subsumsjon).
+- **Mottar** subsumsjoner på `flex.omrade-helse-etterlevelse`. Fra team SAS sendes de dit av [spre-subsumsjon](https://github.com/navikt/sp-spre/tree/main/subsumsjon).
 - **Lagrer** meldingene i en egen Postgres-database i GCP.
 
 ## Kom i gang
