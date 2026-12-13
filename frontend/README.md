@@ -18,6 +18,8 @@ pnpm install
 pnpm run dev
 ```
 
+Installer pre-commit-hooken med `pnpm run install-precommit-hooks`. Den retter og formaterer filene du committer, og kjører typesjekken.
+
 Åpne deretter `http://localhost:5173`. API-kall proxyes til `http://localhost:5173` → backend på
 `http://localhost:8080` (se `vite.config.ts`), så backend-appen må kjøre samtidig (se `LocalApp.kt`
 i hovedprosjektet for å starte en lokal backend med testcontainere og dummy-data).
