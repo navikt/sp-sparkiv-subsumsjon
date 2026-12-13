@@ -2,6 +2,8 @@
 
 Arkiverer subsumsjonene fra etterlevelsesstrømmen, så vi kan se i ettertid hvilke lovbestemmelser som ble vurdert i en sak.
 
+Imaget heter `sp-sparkiv-subsumsjon` som repoet, men Nais-applikasjonen heter av historiske grunner `sparkiv-subsumsjon` og ikke `sp-sparkiv-subsumsjon`.
+
 ## Hva appen gjør
 
 - Leser alle meldinger på `flex.omrade-helse-etterlevelse` og lagrer dem. Meldinger som mangler opplysninger appen trenger for å finne dem igjen, lagres for seg.

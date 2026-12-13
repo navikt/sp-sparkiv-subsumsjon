@@ -5,11 +5,8 @@ postgres = "42.7.15"
 kotliquery = "1.9.1"
 hikaricp = "7.1.0"
 testcontainers = "2.0.5"
-sykepengerGradlePlugins = "20261209.1504"
-sykepenger-libs-testing = "20261201.1521"
-sykepenger-libs-postgres = "20261201.1521"
-sykepenger-libs-kafka-test = "20261201.1521"
-sykepenger-libs-logging = "20261201.1521"
+sykepengerGradlePlugins = "20261213.1315"
+sp-libs = "20261213.1335"
 
 [libraries]
 kafka = { module = "com.github.navikt.tbd-libs:kafka", version.ref = "tbd-libs" }
@@ -21,10 +18,10 @@ postgres = { module = "org.postgresql:postgresql", version.ref = "postgres" }
 hikaricp = { module = "com.zaxxer:HikariCP", version.ref = "hikaricp" }
 tc-pg = { module = "org.testcontainers:testcontainers-postgresql", version.ref = "testcontainers" }
 tc-kafka = { module = "org.testcontainers:testcontainers-kafka", version.ref = "testcontainers" }
-sykepengerLibs-testing = { module = "no.nav.sykepenger.libs:testing", version.ref = "sykepenger-libs-testing" }
-sykepengerLibs-postgres = { module = "no.nav.sykepenger.libs:postgres", version.ref = "sykepenger-libs-postgres" }
-sykepengerLibs-kafka-test = { module = "no.nav.sykepenger.libs:kafka-test", version.ref = "sykepenger-libs-kafka-test" }
-sykepengerLibs-logging = { module = "no.nav.sykepenger.libs:logging", version.ref = "sykepenger-libs-logging" }
+sp-libs-testing = { module = "no.nav.sykepenger.libs:sp-libs-testing", version.ref = "sp-libs" }
+sp-libs-postgres = { module = "no.nav.sykepenger.libs:sp-libs-postgres", version.ref = "sp-libs" }
+sp-libs-kafka-test = { module = "no.nav.sykepenger.libs:sp-libs-kafka-test", version.ref = "sp-libs" }
+sp-libs-logging = { module = "no.nav.sykepenger.libs:sp-libs-logging", version.ref = "sp-libs" }
 
 [bundles]
 db = [
@@ -36,4 +33,4 @@ db = [
 ]
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }
