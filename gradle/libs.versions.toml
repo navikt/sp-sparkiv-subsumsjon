@@ -5,7 +5,7 @@ postgres = "42.7.15"
 kotliquery = "1.9.1"
 hikaricp = "7.1.0"
 testcontainers = "2.0.5"
-sykepengerGradlePlugins = "20261213.1315"
+sykepengerGradlePlugins = "20261214.0829"
 sp-libs = "20261213.1335"
 
 [libraries]
